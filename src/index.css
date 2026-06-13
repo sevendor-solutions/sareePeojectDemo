@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #800020;
+  --color-maroon-light: #9c1c38;
+  --color-maroon-dark: #580014;
+  --color-gold: #D4AF37;
+  --color-gold-light: #e6c55c;
+  --color-gold-dark: #aa8620;
+  --color-cream: #FFF8E7;
+  --color-cream-dark: #f7eecf;
+  --color-cream-light: #fffcf5;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Montserrat", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-cream-light text-slate-800 antialiased overflow-x-hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-maroon);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-maroon-light);
+}
+
+/* Smooth Transitions for routes */
+.page-transition {
+  width: 100%;
+}
